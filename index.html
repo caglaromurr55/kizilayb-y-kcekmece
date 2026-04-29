@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Türk Kızılay | Destek Ol</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+        <!-- Header / Logo -->
+        <header class="header">
+            <div class="logo-container">
+                <!-- Red Crescent Logo -->
+                <img src="logo.png" alt="Türk Kızılay Logosu" style="max-width: 100%; max-height: 100%;">
+            </div>
+            <h1 class="brand-name">TÜRK KIZILAY</h1>
+            <h2 class="branch-name"
+                style="font-size: 1.25rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.25rem;">
+                Büyükçekmece Şubesi</h2>
+            <p class="subtitle">İyilik Sensiz Olmaz</p>
+        </header>
+
+        <!-- Main Actions -->
+        <main class="main-actions">
+
+            <a href="https://forms.office.com/r/C6iurpMNZc" target="_blank" class="action-btn primary-btn">
+                <div class="btn-content">
+                    <i class="fa-solid fa-hands-holding-circle"></i>
+                    <span>Gönüllü Ol</span>
+                </div>
+                <i class="fa-solid fa-chevron-right chevron"></i>
+            </a>
+
+            <button id="donate-btn" class="action-btn secondary-btn">
+                <div class="btn-content">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Bağış Yap</span>
+                </div>
+                <i class="fa-solid fa-chevron-down chevron" id="donate-chevron"></i>
+            </button>
+
+            <!-- IBAN Section (Hidden by default) -->
+            <div id="iban-section" class="iban-container hidden">
+                <div class="iban-card">
+                    <div class="bank-header">
+                        <img src="ziraat.png" alt="Ziraat Bankası" class="bank-logo">
+                        <div style="display: flex; flex-direction: column;">
+                            <span class="bank-name">Türkiye Kızılay Derneği</span>
+                            <span style="font-size: 0.85rem; color: var(--text-secondary);">Ziraat Bankası (TL)</span>
+                        </div>
+                    </div>
+                    <div class="iban-details">
+                        <div class="iban-number" id="ziraat-iban">TR57 0001 0005 8100 0018 6869 28</div>
+                        <button class="copy-btn" onclick="copyIban('ziraat-iban')">
+                            <i class="fa-regular fa-copy"></i> Kopyala
+                        </button>
+                    </div>
+                </div>
+
+                <div class="info-text">
+                    <i class="fa-solid fa-circle-info"></i> İnternet/Mobil bankacılık üzerinden "Ödemeler/Bağış"
+                    menüsünden de doğrudan Kızılay'a masrafsız bağış yapabilirsiniz.
+                </div>
+            </div>
+
+            <a href="https://www.instagram.com/buyukcekmecekizilay/" target="_blank" class="action-btn secondary-btn"
+                style="margin-top: 0.5rem;">
+                <div class="btn-content">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Kızılay Büyükçekmece</span>
+                </div>
+                <i class="fa-solid fa-chevron-right chevron"></i>
+            </a>
+
+            <a href="https://www.instagram.com/genckizilay34bc/" target="_blank" class="action-btn secondary-btn">
+                <div class="btn-content">
+                    <i class="fa-brands fa-instagram"></i>
+                    <span>Genç Kızılay Büyükçekmece</span>
+                </div>
+                <i class="fa-solid fa-chevron-right chevron"></i>
+            </a>
+
+
+
+        </main>
+
+        <!-- Social Media Links -->
+        <footer class="social-footer">
+            <div class="copyright">
+                &copy; <span id="year"></span> Türk Kızılay
+            </div>
+        </footer>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">
+        <i class="fa-solid fa-check-circle"></i> IBAN Kopyalandı!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
